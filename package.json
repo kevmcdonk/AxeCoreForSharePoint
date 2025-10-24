@@ -1,0 +1,22 @@
+{
+  "name": "axecore-for-sharepoint",
+  "version": "0.1.0",
+  "description": "Accessibility checker for SharePoint using axe-core and Puppeteer",
+  "main": "src/index.js",
+  "bin": {
+    "sp-axe": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axe-core": "^4.6.3",
+    "commander": "^11.0.0",
+    "otpauth": "^9.2.2",
+    "p-limit": "^4.0.0",
+    "puppeteer": "^21.0.0",
+    "sanitize-filename": "^1.6.3"
+  }
+}
